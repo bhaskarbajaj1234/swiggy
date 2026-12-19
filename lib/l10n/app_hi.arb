@@ -1,0 +1,45 @@
+{
+  "@@locale": "hi",
+  "appTitle": "स्विगी स्टे",
+  "tagline": "हॉस्टल के तय भोजन, एक बार प्रीपेड।",
+  "navKitchens": "किचन",
+  "navPass": "पास",
+  "navSchedule": "प्लानर",
+  "navOrders": "ऑर्डर",
+  "navProfile": "प्रोफ़ाइल",
+  "kitchenNavDashboard": "ऑर्डर और मेनू",
+  "kitchenNavForecast": "पूर्वानुमान",
+  "kitchenNavEarnings": "कमाई",
+  "tierAll": "सभी",
+  "tierStandard": "स्टैंडर्ड",
+  "tierHighProtein": "हाई-प्रोटीन",
+  "tierHighProteinFull": "हाई-प्रोटीन लो-कार्ब",
+  "voicePrompt": "हे स्टे",
+  "voiceHoldToSpeak": "बोलने के लिए दबाकर रखें या लिखें",
+  "retry": "फिर कोशिश करें",
+  "cancel": "रद्द करें",
+  "confirm": "पुष्टि करें",
+  "settings": "सेटिंग्स",
+  "language": "भाषा",
+  "notifications": "मील रिमाइंडर",
+  "mcpDebugToggle": "MCP डीबग पैनल",
+  "mcpPoweredBy": "Swiggy MCP द्वारा संचालित",
+  "signOut": "अकाउंट बदलें / लॉग आउट",
+  "demoModeBanner": "डेमो मोड",
+  "creditsLeftLabel": "{credits} क्रेडिट बचे हैं",
+  "@creditsLeftLabel": {
+    "placeholders": {
+      "credits": {
+        "type": "String"
+      }
+    }
+  },
+  "payZeroBanner": "अभी ₹0 देना है",
+  "insufficientCreditsTitle": "इस मील के लिए पर्याप्त क्रेडिट नहीं हैं",
+  "proteinBoostTitle": "प्रोटीन बूस्ट",
+  "proteinBoostSubtitle": "₹700 में +5 क्रेडिट — वर्तमान पास के साथ मान्य",
+  "standardEquivalent": "स्टैंडर्ड ₹150/मील",
+  "highProteinEquivalent": "हाई-प्रोटीन ₹220/मील समतुल्य",
+  "rolloverRule": "अधिकतम 2 बचे हुए क्रेडिट अगले महीने जुड़ते हैं",
+  "monthlyProteinTitle": "इस महीने पास से प्रोटीन"
+}

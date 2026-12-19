@@ -1,0 +1,45 @@
+{
+  "@@locale": "en",
+  "appTitle": "Swiggy Stay",
+  "tagline": "Predictable hostel meals, prepaid once.",
+  "navKitchens": "Kitchens",
+  "navPass": "Pass",
+  "navSchedule": "Planner",
+  "navOrders": "Orders",
+  "navProfile": "Profile",
+  "kitchenNavDashboard": "Orders & Menu",
+  "kitchenNavForecast": "Forecast",
+  "kitchenNavEarnings": "Earnings",
+  "tierAll": "All",
+  "tierStandard": "Standard",
+  "tierHighProtein": "High-Protein",
+  "tierHighProteinFull": "High-Protein Low-Carb",
+  "voicePrompt": "Hey Stay",
+  "voiceHoldToSpeak": "Hold to speak or type below",
+  "retry": "Retry",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "settings": "Settings",
+  "language": "Language",
+  "notifications": "Meal reminders",
+  "mcpDebugToggle": "MCP debug panel",
+  "mcpPoweredBy": "Powered by Swiggy MCP",
+  "signOut": "Switch account / Sign out",
+  "demoModeBanner": "Demo Mode",
+  "creditsLeftLabel": "{credits} credits left",
+  "@creditsLeftLabel": {
+    "placeholders": {
+      "credits": {
+        "type": "String"
+      }
+    }
+  },
+  "payZeroBanner": "₹0 to pay now",
+  "insufficientCreditsTitle": "Not enough credits for this meal",
+  "proteinBoostTitle": "Protein Boost",
+  "proteinBoostSubtitle": "+5 credits for ₹700 — valid with your current pass",
+  "standardEquivalent": "Standard ₹150/meal",
+  "highProteinEquivalent": "High-Protein ₹220/meal equivalent",
+  "rolloverRule": "Max 2 unused credits roll over to next cycle",
+  "monthlyProteinTitle": "Protein via pass this month"
+}
